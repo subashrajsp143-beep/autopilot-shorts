@@ -526,7 +526,8 @@
     "ae75ISNdIs8",
     "wmHH9pWZ2bw",
     "QXaHJJiztv4",
-    "vqxx5Xq6fQg"
+    "vqxx5Xq6fQg",
+    "2CZwJ3YIAiE"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -780,7 +781,8 @@
     "story3d_munna_bhai_jhappi_budget_parody",
     "story3d_panchayat_cctv_security_parody",
     "story3d_mirzapur_home_loan_verification_parody",
-    "story3d_hera_pheri_tax_filing_parody"
+    "story3d_hera_pheri_tax_filing_parody",
+    "story3d_chota_chetan_tax_audit"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1326,7 +1328,8 @@
     "जब जादू की झप्पी का बजट बन गया! 😂🫂 #Shorts",
     "जब फुलेरा गाँव में लगे सीसीटीवी कैमरे! 😂📹 #Shorts #Panchayat",
     "जब कालीन भैया की गद्दी पर आया बैंक लोन! 😂👑 #Shorts",
-    "जब बाबूराव ने भरा इनकम टैक्स! 💸😂 #Shorts"
+    "जब बाबूराव ने भरा इनकम टैक्स! 💸😂 #Shorts",
+    "जब बाबूराव को इनकम टैक्स का नोटिस मिला! 💸😂 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1380,7 +1383,8 @@
     "munna_bhai_jhappi_budget_parody",
     "panchayat_cctv_security_parody",
     "mirzapur_home_loan_verification_parody",
-    "hera_pheri_tax_filing_parody"
+    "hera_pheri_tax_filing_parody",
+    "chota_chetan_tax_audit"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1694,6 +1698,12 @@
       "channel_id": 3,
       "source_id": "story3d_hera_pheri_tax_filing_parody",
       "timestamp": "2026-11-27T22:54:52.599071+00:00"
+    },
+    {
+      "dhash": "4c71f2f0e8e8e869",
+      "channel_id": 3,
+      "source_id": "story3d_chota_chetan_tax_audit",
+      "timestamp": "2026-11-28T21:48:25.960719+00:00"
     }
   ],
   "upload_logs": [
@@ -6072,6 +6082,17 @@
       "channel_id": 3,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-11-28T21:48:25.950691+00:00",
+      "title": "जब बाबूराव को इनकम टैक्स का नोटिस मिला! 💸😂 #Shorts",
+      "type": "Animated Story (Munna Bhai MBBS / Gullak) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "2CZwJ3YIAiE",
+      "source_id": "story3d_chota_chetan_tax_audit",
+      "query": "Munna Bhai MBBS / Gullak (Heartwarming & hilarious Indian twist)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8183,6 +8204,21 @@
       "owner_token": "tok_3409_1795820087472_71c75b7c",
       "uploading_timestamp": "2026-11-27T22:54:47.481005+00:00",
       "completed_timestamp": "2026-11-27T22:54:52.590973+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_chota_chetan_tax_audit": {
+      "source_id": "story3d_chota_chetan_tax_audit",
+      "channel_id": 3,
+      "title": "जब बाबूराव को इनकम टैक्स का नोटिस मिला! 💸😂 #Shorts",
+      "attempt_timestamp": "2026-11-28T21:48:22.438209+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "2CZwJ3YIAiE",
+      "error_details": null,
+      "pid": 3625,
+      "owner_token": "tok_3625_1795902502438_eaef8456",
+      "uploading_timestamp": "2026-11-28T21:48:22.449487+00:00",
+      "completed_timestamp": "2026-11-28T21:48:25.950691+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
