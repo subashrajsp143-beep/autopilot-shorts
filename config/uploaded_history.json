@@ -528,7 +528,9 @@
     "QXaHJJiztv4",
     "vqxx5Xq6fQg",
     "2CZwJ3YIAiE",
-    "GMA1MX6CWR4"
+    "GMA1MX6CWR4",
+    "jDRyzBX45DI",
+    "yoe5P0vXIPU"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -784,7 +786,9 @@
     "story3d_mirzapur_home_loan_verification_parody",
     "story3d_hera_pheri_tax_filing_parody",
     "story3d_chota_chetan_tax_audit",
-    "zack3d_holding_pee_risks_science"
+    "zack3d_holding_pee_risks_science",
+    "ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
+    "FuriousCuriousAntelopeUWot"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -922,7 +926,9 @@
     "twitch:erobb221",
     "twitch:caseoh_",
     "twitch:realeastryan",
-    "Hera Pheri / Phir Hera Pheri (Baburao-Raju-Shyam scheme comedy)"
+    "Hera Pheri / Phir Hera Pheri (Baburao-Raju-Shyam scheme comedy)",
+    "twitch:IShowSpeed",
+    "twitch:carryminati"
   ],
   "used_script_titles": [
     "3 साइकोलॉजिकल ट्रिक्स जो सबको आपका दीवाना बना देंगी! 😱 #Shorts #PsychologyFacts",
@@ -1332,7 +1338,9 @@
     "जब कालीन भैया की गद्दी पर आया बैंक लोन! 😂👑 #Shorts",
     "जब बाबूराव ने भरा इनकम टैक्स! 💸😂 #Shorts",
     "जब बाबूराव को इनकम टैक्स का नोटिस मिला! 💸😂 #Shorts",
-    "क्या होगा अगर आप पेशाब रोक लें? 🚽⚠️ #Shorts"
+    "क्या होगा अगर आप पेशाब रोक लें? 🚽⚠️ #Shorts",
+    "MELLSTROY SURPRISES SPEED ON STREAM! 😱 #Shorts",
+    "CARRYMINATI GOD LEVEL SNIPING! 😱 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1388,7 +1396,9 @@
     "mirzapur_home_loan_verification_parody",
     "hera_pheri_tax_filing_parody",
     "chota_chetan_tax_audit",
-    "holding_pee_risks_science"
+    "holding_pee_risks_science",
+    "gaming_ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
+    "gaming_FuriousCuriousAntelopeUWot"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1714,6 +1724,18 @@
       "channel_id": 1,
       "source_id": "zack3d_holding_pee_risks_science",
       "timestamp": "2026-11-29T14:17:51.304677+00:00"
+    },
+    {
+      "dhash": "f0db336969969449",
+      "channel_id": 2,
+      "source_id": "ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
+      "timestamp": "2026-11-29T17:59:34.485808+00:00"
+    },
+    {
+      "dhash": "0e0f315c3c339127",
+      "channel_id": 2,
+      "source_id": "FuriousCuriousAntelopeUWot",
+      "timestamp": "2026-11-29T17:59:41.998892+00:00"
     }
   ],
   "upload_logs": [
@@ -6114,6 +6136,28 @@
       "channel_id": 1,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-11-29T17:59:34.477574+00:00",
+      "title": "MELLSTROY SURPRISES SPEED ON STREAM! 😱 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "jDRyzBX45DI",
+      "source_id": "ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
+      "query": "twitch:IShowSpeed",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-11-29T17:59:41.990686+00:00",
+      "title": "CARRYMINATI GOD LEVEL SNIPING! 😱 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "yoe5P0vXIPU",
+      "source_id": "FuriousCuriousAntelopeUWot",
+      "query": "twitch:carryminati",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8255,6 +8299,36 @@
       "owner_token": "tok_3652_1795961861044_0b1ec40d",
       "uploading_timestamp": "2026-11-29T14:17:41.053907+00:00",
       "completed_timestamp": "2026-11-29T14:17:51.293485+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:ProudBigPuffinDatSheffy-wLO63vExUgyVcidV": {
+      "source_id": "ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
+      "channel_id": 2,
+      "title": "MELLSTROY SURPRISES SPEED ON STREAM! 😱 #Shorts",
+      "attempt_timestamp": "2026-11-29T17:59:28.830298+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "jDRyzBX45DI",
+      "error_details": null,
+      "pid": 3433,
+      "owner_token": "tok_3433_1795975168830_d9b44d10",
+      "uploading_timestamp": "2026-11-29T17:59:28.838436+00:00",
+      "completed_timestamp": "2026-11-29T17:59:34.477574+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:FuriousCuriousAntelopeUWot": {
+      "source_id": "FuriousCuriousAntelopeUWot",
+      "channel_id": 2,
+      "title": "CARRYMINATI GOD LEVEL SNIPING! 😱 #Shorts",
+      "attempt_timestamp": "2026-11-29T17:59:38.502663+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "yoe5P0vXIPU",
+      "error_details": null,
+      "pid": 3433,
+      "owner_token": "tok_3433_1795975178502_a0db7bab",
+      "uploading_timestamp": "2026-11-29T17:59:38.510903+00:00",
+      "completed_timestamp": "2026-11-29T17:59:41.990686+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
