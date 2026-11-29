@@ -527,7 +527,8 @@
     "wmHH9pWZ2bw",
     "QXaHJJiztv4",
     "vqxx5Xq6fQg",
-    "2CZwJ3YIAiE"
+    "2CZwJ3YIAiE",
+    "GMA1MX6CWR4"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -782,7 +783,8 @@
     "story3d_panchayat_cctv_security_parody",
     "story3d_mirzapur_home_loan_verification_parody",
     "story3d_hera_pheri_tax_filing_parody",
-    "story3d_chota_chetan_tax_audit"
+    "story3d_chota_chetan_tax_audit",
+    "zack3d_holding_pee_risks_science"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1329,7 +1331,8 @@
     "जब फुलेरा गाँव में लगे सीसीटीवी कैमरे! 😂📹 #Shorts #Panchayat",
     "जब कालीन भैया की गद्दी पर आया बैंक लोन! 😂👑 #Shorts",
     "जब बाबूराव ने भरा इनकम टैक्स! 💸😂 #Shorts",
-    "जब बाबूराव को इनकम टैक्स का नोटिस मिला! 💸😂 #Shorts"
+    "जब बाबूराव को इनकम टैक्स का नोटिस मिला! 💸😂 #Shorts",
+    "क्या होगा अगर आप पेशाब रोक लें? 🚽⚠️ #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1384,7 +1387,8 @@
     "panchayat_cctv_security_parody",
     "mirzapur_home_loan_verification_parody",
     "hera_pheri_tax_filing_parody",
-    "chota_chetan_tax_audit"
+    "chota_chetan_tax_audit",
+    "holding_pee_risks_science"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1704,6 +1708,12 @@
       "channel_id": 3,
       "source_id": "story3d_chota_chetan_tax_audit",
       "timestamp": "2026-11-28T21:48:25.960719+00:00"
+    },
+    {
+      "dhash": "96aa8e8e0a0f0f96",
+      "channel_id": 1,
+      "source_id": "zack3d_holding_pee_risks_science",
+      "timestamp": "2026-11-29T14:17:51.304677+00:00"
     }
   ],
   "upload_logs": [
@@ -6093,6 +6103,17 @@
       "channel_id": 3,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-11-29T14:17:51.293485+00:00",
+      "title": "क्या होगा अगर आप पेशाब रोक लें? 🚽⚠️ #Shorts",
+      "type": "Zack 3D Hindi Explainer (Deep Ocean & Earth) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "GMA1MX6CWR4",
+      "source_id": "zack3d_holding_pee_risks_science",
+      "query": "Deep Ocean & Earth Wonders",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8219,6 +8240,21 @@
       "owner_token": "tok_3625_1795902502438_eaef8456",
       "uploading_timestamp": "2026-11-28T21:48:22.449487+00:00",
       "completed_timestamp": "2026-11-28T21:48:25.950691+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_holding_pee_risks_science": {
+      "source_id": "zack3d_holding_pee_risks_science",
+      "channel_id": 1,
+      "title": "क्या होगा अगर आप पेशाब रोक लें? 🚽⚠️ #Shorts",
+      "attempt_timestamp": "2026-11-29T14:17:41.044044+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "GMA1MX6CWR4",
+      "error_details": null,
+      "pid": 3652,
+      "owner_token": "tok_3652_1795961861044_0b1ec40d",
+      "uploading_timestamp": "2026-11-29T14:17:41.053907+00:00",
+      "completed_timestamp": "2026-11-29T14:17:51.293485+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
