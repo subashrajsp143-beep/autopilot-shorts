@@ -530,7 +530,9 @@
     "2CZwJ3YIAiE",
     "GMA1MX6CWR4",
     "jDRyzBX45DI",
-    "yoe5P0vXIPU"
+    "yoe5P0vXIPU",
+    "ipqNL4Cry0g",
+    "9wb8LisUEoU"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -788,7 +790,9 @@
     "story3d_chota_chetan_tax_audit",
     "zack3d_holding_pee_risks_science",
     "ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
-    "FuriousCuriousAntelopeUWot"
+    "FuriousCuriousAntelopeUWot",
+    "story3d_panchayat_attendance_selfie_parody",
+    "story3d_mirzapur_throne_wi_fi_parody"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1340,7 +1344,9 @@
     "जब बाबूराव को इनकम टैक्स का नोटिस मिला! 💸😂 #Shorts",
     "क्या होगा अगर आप पेशाब रोक लें? 🚽⚠️ #Shorts",
     "MELLSTROY SURPRISES SPEED ON STREAM! 😱 #Shorts",
-    "CARRYMINATI GOD LEVEL SNIPING! 😱 #Shorts"
+    "CARRYMINATI GOD LEVEL SNIPING! 😱 #Shorts",
+    "फुलेरा में ग्रुप सेल्फी का ड्रामा! 😂📸 #Shorts #Panchayat",
+    "कालीन भैया का वाईफाई पासवर्ड! 😂👑 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1398,7 +1404,9 @@
     "chota_chetan_tax_audit",
     "holding_pee_risks_science",
     "gaming_ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
-    "gaming_FuriousCuriousAntelopeUWot"
+    "gaming_FuriousCuriousAntelopeUWot",
+    "panchayat_attendance_selfie_parody",
+    "mirzapur_throne_wi_fi_parody"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1736,6 +1744,18 @@
       "channel_id": 2,
       "source_id": "FuriousCuriousAntelopeUWot",
       "timestamp": "2026-11-29T17:59:41.998892+00:00"
+    },
+    {
+      "dhash": "e8e3bc040c6ccccc",
+      "channel_id": 3,
+      "source_id": "story3d_panchayat_attendance_selfie_parody",
+      "timestamp": "2026-11-29T21:52:28.407029+00:00"
+    },
+    {
+      "dhash": "510f0f8d97069616",
+      "channel_id": 3,
+      "source_id": "story3d_mirzapur_throne_wi_fi_parody",
+      "timestamp": "2026-11-29T21:52:37.029098+00:00"
     }
   ],
   "upload_logs": [
@@ -6158,6 +6178,28 @@
       "channel_id": 2,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-11-29T21:52:28.396711+00:00",
+      "title": "फुलेरा में ग्रुप सेल्फी का ड्रामा! 😂📸 #Shorts #Panchayat",
+      "type": "Animated Story (Panchayat) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "ipqNL4Cry0g",
+      "source_id": "story3d_panchayat_attendance_selfie_parody",
+      "query": "Panchayat (Phulera village comedy & Sachiv/Pradhan parody)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-11-29T21:52:37.018807+00:00",
+      "title": "कालीन भैया का वाईफाई पासवर्ड! 😂👑 #Shorts",
+      "type": "Animated Story (Mirzapur) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "9wb8LisUEoU",
+      "source_id": "story3d_mirzapur_throne_wi_fi_parody",
+      "query": "Mirzapur (Gangster throne room comedy/twist parody)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8329,6 +8371,36 @@
       "owner_token": "tok_3433_1795975178502_a0db7bab",
       "uploading_timestamp": "2026-11-29T17:59:38.510903+00:00",
       "completed_timestamp": "2026-11-29T17:59:41.990686+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_panchayat_attendance_selfie_parody": {
+      "source_id": "story3d_panchayat_attendance_selfie_parody",
+      "channel_id": 3,
+      "title": "फुलेरा में ग्रुप सेल्फी का ड्रामा! 😂📸 #Shorts #Panchayat",
+      "attempt_timestamp": "2026-11-29T21:52:24.735517+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "ipqNL4Cry0g",
+      "error_details": null,
+      "pid": 3650,
+      "owner_token": "tok_3650_1795989144735_9c87a745",
+      "uploading_timestamp": "2026-11-29T21:52:24.745732+00:00",
+      "completed_timestamp": "2026-11-29T21:52:28.396711+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_mirzapur_throne_wi_fi_parody": {
+      "source_id": "story3d_mirzapur_throne_wi_fi_parody",
+      "channel_id": 3,
+      "title": "कालीन भैया का वाईफाई पासवर्ड! 😂👑 #Shorts",
+      "attempt_timestamp": "2026-11-29T21:52:32.428054+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "9wb8LisUEoU",
+      "error_details": null,
+      "pid": 3650,
+      "owner_token": "tok_3650_1795989152428_fe8fd98a",
+      "uploading_timestamp": "2026-11-29T21:52:32.438065+00:00",
+      "completed_timestamp": "2026-11-29T21:52:37.018807+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
