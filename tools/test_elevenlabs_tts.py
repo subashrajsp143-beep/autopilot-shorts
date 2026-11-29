@@ -197,6 +197,9 @@ class ElevenLabsIntegrationTests(unittest.TestCase):
         yt_queries = " ".join(item["q"].lower() for item in GAMING_QUERY_POOL)
         twitch_games = [item["name"] for item in TWITCH_GAMING_SOURCES if item["kind"] == "game"]
         self.assertIn("gta 6", yt_queries)
+        self.assertIn("ishowspeed", yt_queries)
+        self.assertIn("carryminati", yt_queries)
+        self.assertIn("techno gamerz", yt_queries)
         self.assertIn("marvel rivals", yt_queries)
         self.assertIn("Grand Theft Auto VI", twitch_games)
         self.assertIn("Marvel Rivals", twitch_games)

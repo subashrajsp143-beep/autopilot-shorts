@@ -43,23 +43,22 @@ from src.thumbnail_generator import ThumbnailGenerator
 
 GAMING_QUERY_POOL: List[Dict[str, str]] = [
     {"q": "GTA 6 viral gameplay trailer reaction shorts", "creator": "GTA VI", "lang": "en", "banner": "GTA 6 IS INSANE!"},
-    {"q": "GTA VI secret details trailer breakdown viral shorts", "creator": "GTA VI", "lang": "en", "banner": "GTA 6 HIDDEN DETAILS!"},
-    {"q": "IShowSpeed GTA 6 reaction rage gaming shorts", "creator": "IShowSpeed", "lang": "en", "banner": "SPEED ON GTA 6!"},
+    {"q": "IShowSpeed crazy rage gaming reaction shorts", "creator": "IShowSpeed", "lang": "en", "banner": "SPEED LOSES HIS MIND!"},
+    {"q": "CarryMinati funny gaming live reaction shorts", "creator": "CarryMinati", "lang": "hi", "banner": "CARRYMINATI OP!"},
     {"q": "Techno Gamerz GTA 6 GTA 5 trending gameplay shorts", "creator": "Techno Gamerz", "lang": "hi", "banner": "TECHNO GAMERZ GTA!"},
-    {"q": "Marvel Rivals insane clutch viral gaming shorts", "creator": "Marvel Rivals", "lang": "en", "banner": "MARVEL RIVALS INSANE!"},
-    {"q": "CarryMinati trending game live reaction shorts", "creator": "CarryMinati", "lang": "hi", "banner": "CARRYMINATI OP REACTION!"},
-    {"q": "Kai Cenat trending game viral reaction shorts", "creator": "Kai Cenat", "lang": "en", "banner": "KAI CENAT CRAZY MOMENT!"},
-    {"q": "Triggered Insaan trending game funny shorts", "creator": "Triggered Insaan", "lang": "hi", "banner": "TRIGGERED INSAAN FUNNY!"},
-    {"q": "GTA 5 FiveM RP craziest viral stunt shorts", "creator": "GTA 5 RP", "lang": "en", "banner": "GTA IMPOSSIBLE STUNT!"},
+    {"q": "GTA VI secret details trailer breakdown viral shorts", "creator": "GTA VI", "lang": "en", "banner": "GTA 6 HIDDEN DETAILS!"},
+    {"q": "IShowSpeed GTA 6 Ronaldo reaction viral shorts", "creator": "IShowSpeed", "lang": "en", "banner": "SPEED ON GTA 6!"},
+    {"q": "Triggered Insaan gaming funny reaction shorts", "creator": "Triggered Insaan", "lang": "hi", "banner": "TRIGGERED INSAAN FUNNY!"},
+    {"q": "Techno Gamerz Ujjwal crazy stunt GTA shorts", "creator": "Techno Gamerz", "lang": "hi", "banner": "TECHNO GAMERZ STUNT!"},
+    {"q": "Kai Cenat trending game viral reaction shorts", "creator": "Kai Cenat", "lang": "en", "banner": "KAI CENAT CRAZY STREAM!"},
+    {"q": "CarryMinati BGMI GTA live roast gaming shorts", "creator": "CarryMinati", "lang": "hi", "banner": "CARRYMINATI ROAST!"},
+    {"q": "MrBeast Gaming craziest challenge viral shorts", "creator": "MrBeast Gaming", "lang": "en", "banner": "MRBEAST GAMING INSANE!"},
     {"q": "Total Gaming Ajju Bhai trending clutch shorts", "creator": "Total Gaming", "lang": "hi", "banner": "AJJU BHAI OP MOMENT!"},
-    {"q": "Black Myth Wukong Elden Ring insane boss fight shorts", "creator": "Trending RPG", "lang": "en", "banner": "UNREAL BOSS FIGHT!"},
-    {"q": "Scout OP BGMI insane 1v4 clutch shorts", "creator": "Scout", "lang": "hi", "banner": "SCOUT 1V4 INSANE CLUTCH!"},
+    {"q": "GTA 5 FiveM RP craziest viral stunt shorts", "creator": "GTA 5 RP", "lang": "en", "banner": "GTA IMPOSSIBLE STUNT!"},
     {"q": "CaseOh trending horror game jumpscare shorts", "creator": "CaseOh", "lang": "en", "banner": "CASEOH JUMPSCARE RAGE!"},
-    {"q": "Valorant craziest ace streamer reaction shorts", "creator": "Valorant", "lang": "en", "banner": "IMPOSSIBLE VALORANT ACE!"},
+    {"q": "Marvel Rivals insane clutch viral gaming shorts", "creator": "Marvel Rivals", "lang": "en", "banner": "MARVEL RIVALS INSANE!"},
     {"q": "BeastBoyShub trending horror game reaction shorts", "creator": "BeastBoyShub", "lang": "hi", "banner": "BBS CRAZY REACTION!"},
-    {"q": "FC 26 FIFA craziest goal viral gaming shorts", "creator": "EA Sports FC 26", "lang": "en", "banner": "IMPOSSIBLE FC 26 GOAL!"},
-    {"q": "Payal Gaming live stream trending clutch shorts", "creator": "Payal Gaming", "lang": "hi", "banner": "LIVE STREAM CHAOS!"},
-    {"q": "MrBeast Gaming trending challenge shorts", "creator": "MrBeast Gaming", "lang": "en", "banner": "CRAZIEST GAMING CHALLENGE!"},
+    {"q": "Scout OP BGMI insane 1v4 clutch shorts", "creator": "Scout", "lang": "hi", "banner": "SCOUT 1V4 CLUTCH!"},
 ]
 
 VIRAL_TRENDING_POOL: List[Dict[str, str]] = [
@@ -80,17 +79,16 @@ VIRAL_TRENDING_POOL: List[Dict[str, str]] = [
 
 TWITCH_GAMING_SOURCES: List[Dict[str, str]] = [
     {"kind": "game", "name": "Grand Theft Auto VI", "creator": "GTA VI Viral", "banner": "GTA 6 TRENDING CLIP!"},
-    {"kind": "game", "name": "Marvel Rivals", "creator": "Marvel Rivals Viral", "banner": "INSANE MARVEL RIVALS PLAY!"},
+    {"kind": "user", "name": "ishowspeed", "creator": "IShowSpeed", "banner": "ISHOWSPEED CRAZY CLIP!"},
+    {"kind": "user", "name": "carryminati", "creator": "CarryMinati", "banner": "CARRYMINATI OP CLIP!"},
+    {"kind": "user", "name": "technogamerz", "creator": "Techno Gamerz", "banner": "TECHNO GAMERZ CLIP!"},
     {"kind": "game", "name": "Grand Theft Auto V", "creator": "GTA 5 Viral", "banner": "GTA 5 INSANE CLIP!"},
+    {"kind": "game", "name": "Marvel Rivals", "creator": "Marvel Rivals Viral", "banner": "INSANE MARVEL RIVALS PLAY!"},
     {"kind": "user", "name": "kaicenat", "creator": "Kai Cenat", "banner": "KAI CENAT CRAZY STREAM!"},
-    {"kind": "game", "name": "EA Sports FC 26", "creator": "FC 26 Viral", "banner": "CRAZY FC 26 GOAL!"},
-    {"kind": "game", "name": "Call of Duty: Warzone", "creator": "Warzone Viral", "banner": "UNREAL WARZONE CLUTCH!"},
+    {"kind": "user", "name": "triggeredinsaan", "creator": "Triggered Insaan", "banner": "TRIGGERED INSAAN FUNNY!"},
     {"kind": "user", "name": "caseoh_", "creator": "CaseOh", "banner": "CASEOH INSANE REACTION!"},
-    {"kind": "game", "name": "VALORANT", "creator": "Valorant Viral", "banner": "IMPOSSIBLE VALORANT PLAY!"},
-    {"kind": "game", "name": "Elden Ring", "creator": "Elden Ring Viral", "banner": "INSANE BOSS CLUTCH!"},
+    {"kind": "user", "name": "mortal", "creator": "Mortal", "banner": "MORTAL OP CLUTCH!"},
     {"kind": "user", "name": "jynxzi", "creator": "Jynxzi", "banner": "JYNXZI FUNNIEST RAGE!"},
-    {"kind": "game", "name": "Fortnite", "creator": "Fortnite Viral", "banner": "INSANE FORTNITE CLUTCH!"},
-    {"kind": "game", "name": "Counter-Strike", "creator": "CS2 Viral", "banner": "UNREAL CS2 ACE!"},
     {"kind": "user", "name": "xqc", "creator": "xQc", "banner": "XQC UNHINGED MOMENT!"},
     {"kind": "user", "name": "tarik", "creator": "Tarik", "banner": "INSANE PRO CLUTCH!"},
 ]
@@ -214,39 +212,44 @@ Return strict JSON:
         for offset in range(len(TWITCH_GAMING_SOURCES)):
             src = TWITCH_GAMING_SOURCES[(start_idx + offset) % len(TWITCH_GAMING_SOURCES)]
             name = src["name"]
-            if src["kind"] == "user":
-                gql = f'query {{ user(login: "{name}") {{ clips(first: 15, criteria: {{ period: LAST_WEEK }}) {{ edges {{ node {{ slug title url durationSeconds viewCount broadcaster {{ displayName }} }} }} }} }} }}'
-            else:
-                gql = f'query {{ game(name: "{name}") {{ clips(first: 15, criteria: {{ period: LAST_WEEK, languages: [EN, HI] }}) {{ edges {{ node {{ slug title url durationSeconds viewCount broadcaster {{ displayName }} }} }} }} }} }}'
-            try:
-                req = urllib.request.Request(
-                    "https://gql.twitch.tv/gql",
-                    data=json.dumps({"query": gql}).encode("utf-8"),
-                    headers={
-                        "Client-ID": "kimne78kx3ncx6brgo4mv6wki5h1ko",
-                        "Content-Type": "application/json",
-                        "User-Agent": "Mozilla/5.0",
-                    },
-                )
-                payload = json.loads(urllib.request.urlopen(req, timeout=12).read().decode("utf-8"))
-                container = (payload.get("data") or {}).get(src["kind"]) or {}
-                edges = (container.get("clips") or {}).get("edges") or []
-                for edge in edges:
-                    node = (edge or {}).get("node") or {}
-                    slug = node.get("slug", "")
-                    title = node.get("title", "")
-                    dur = float(node.get("durationSeconds") or 0)
-                    bname = (node.get("broadcaster") or {}).get("displayName") or src["creator"]
-                    if not slug or slug in session_ids or self.tracker.is_source_used(slug) or self.tracker.is_title_used(title):
-                        continue
-                    if dur < 10 or dur > 60:
-                        continue
-                    cfg_item = {"creator": bname, "lang": "en", "banner": src["banner"]}
-                    results.append((slug, title, dur, node.get("url") or f"https://clips.twitch.tv/{slug}", cfg_item))
-                if len(results) >= 8:
-                    break
-            except Exception as e:
-                print(f"Notice: Twitch query failed for {name}: {e}")
+            periods = ("LAST_WEEK", "LAST_MONTH", "ALL_TIME") if src["kind"] == "user" else ("LAST_WEEK", "LAST_MONTH")
+            edges = []
+            for period in periods:
+                if src["kind"] == "user":
+                    gql = f'query {{ user(login: "{name}") {{ clips(first: 15, criteria: {{ period: {period} }}) {{ edges {{ node {{ slug title url durationSeconds viewCount broadcaster {{ displayName }} }} }} }} }} }}'
+                else:
+                    gql = f'query {{ game(name: "{name}") {{ clips(first: 15, criteria: {{ period: {period}, languages: [EN, HI] }}) {{ edges {{ node {{ slug title url durationSeconds viewCount broadcaster {{ displayName }} }} }} }} }} }}'
+                try:
+                    req = urllib.request.Request(
+                        "https://gql.twitch.tv/gql",
+                        data=json.dumps({"query": gql}).encode("utf-8"),
+                        headers={
+                            "Client-ID": "kimne78kx3ncx6brgo4mv6wki5h1ko",
+                            "Content-Type": "application/json",
+                            "User-Agent": "Mozilla/5.0",
+                        },
+                    )
+                    payload = json.loads(urllib.request.urlopen(req, timeout=12).read().decode("utf-8"))
+                    container = (payload.get("data") or {}).get(src["kind"]) or {}
+                    edges = (container.get("clips") or {}).get("edges") or []
+                    if edges:
+                        break
+                except Exception as e:
+                    print(f"Notice: Twitch query failed for {name} ({period}): {e}")
+            for edge in edges:
+                node = (edge or {}).get("node") or {}
+                slug = node.get("slug", "")
+                title = node.get("title", "")
+                dur = float(node.get("durationSeconds") or 0)
+                bname = (node.get("broadcaster") or {}).get("displayName") or src["creator"]
+                if not slug or slug in session_ids or self.tracker.is_source_used(slug) or self.tracker.is_title_used(title):
+                    continue
+                if dur < 10 or dur > 60:
+                    continue
+                cfg_item = {"creator": bname, "lang": "en", "banner": src["banner"]}
+                results.append((slug, title, dur, node.get("url") or f"https://clips.twitch.tv/{slug}", cfg_item))
+            if len(results) >= 8:
+                break
         return results
 
     def _finalize_clip(
