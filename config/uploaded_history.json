@@ -532,7 +532,8 @@
     "jDRyzBX45DI",
     "yoe5P0vXIPU",
     "ipqNL4Cry0g",
-    "9wb8LisUEoU"
+    "9wb8LisUEoU",
+    "BcevzozRemM"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -792,7 +793,8 @@
     "ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
     "FuriousCuriousAntelopeUWot",
     "story3d_panchayat_attendance_selfie_parody",
-    "story3d_mirzapur_throne_wi_fi_parody"
+    "story3d_mirzapur_throne_wi_fi_parody",
+    "zack3d_staring_at_flashing_lights_seizure"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1346,7 +1348,8 @@
     "MELLSTROY SURPRISES SPEED ON STREAM! 😱 #Shorts",
     "CARRYMINATI GOD LEVEL SNIPING! 😱 #Shorts",
     "फुलेरा में ग्रुप सेल्फी का ड्रामा! 😂📸 #Shorts #Panchayat",
-    "कालीन भैया का वाईफाई पासवर्ड! 😂👑 #Shorts"
+    "कालीन भैया का वाईफाई पासवर्ड! 😂👑 #Shorts",
+    "अगर आप तेज लाइट को लगातार देखें तो क्या होगा? ⚡😱 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1406,7 +1409,8 @@
     "gaming_ProudBigPuffinDatSheffy-wLO63vExUgyVcidV",
     "gaming_FuriousCuriousAntelopeUWot",
     "panchayat_attendance_selfie_parody",
-    "mirzapur_throne_wi_fi_parody"
+    "mirzapur_throne_wi_fi_parody",
+    "staring_at_flashing_lights_seizure"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1756,6 +1760,12 @@
       "channel_id": 3,
       "source_id": "story3d_mirzapur_throne_wi_fi_parody",
       "timestamp": "2026-11-29T21:52:37.029098+00:00"
+    },
+    {
+      "dhash": "133bcc8e0e0f0f96",
+      "channel_id": 1,
+      "source_id": "zack3d_staring_at_flashing_lights_seizure",
+      "timestamp": "2026-11-30T16:56:53.557531+00:00"
     }
   ],
   "upload_logs": [
@@ -6200,6 +6210,17 @@
       "channel_id": 3,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-11-30T16:56:53.549134+00:00",
+      "title": "अगर आप तेज लाइट को लगातार देखें तो क्या होगा? ⚡😱 #Shorts",
+      "type": "Zack 3D Hindi Explainer (Dark Psychology & ) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "BcevzozRemM",
+      "source_id": "zack3d_staring_at_flashing_lights_seizure",
+      "query": "Dark Psychology & Mind Tricks",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8401,6 +8422,21 @@
       "owner_token": "tok_3650_1795989152428_fe8fd98a",
       "uploading_timestamp": "2026-11-29T21:52:32.438065+00:00",
       "completed_timestamp": "2026-11-29T21:52:37.018807+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_staring_at_flashing_lights_seizure": {
+      "source_id": "zack3d_staring_at_flashing_lights_seizure",
+      "channel_id": 1,
+      "title": "अगर आप तेज लाइट को लगातार देखें तो क्या होगा? ⚡😱 #Shorts",
+      "attempt_timestamp": "2026-11-30T16:56:47.993249+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "BcevzozRemM",
+      "error_details": null,
+      "pid": 3587,
+      "owner_token": "tok_3587_1796057807993_26980eef",
+      "uploading_timestamp": "2026-11-30T16:56:48.000741+00:00",
+      "completed_timestamp": "2026-11-30T16:56:53.549134+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
