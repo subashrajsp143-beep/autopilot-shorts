@@ -537,7 +537,9 @@
     "JgR3nb-NRrQ",
     "O32D73JqUlU",
     "oBpjbSc-zgw",
-    "Al3hg8e313M"
+    "Al3hg8e313M",
+    "HRyT_tuPUZ8",
+    "Jxt5UXThx6U"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -802,7 +804,9 @@
     "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
     "AggressiveSuaveAirGuitarAMPEnergyCherry",
     "story3d_hera_pheri_startup_pitch",
-    "story3d_viva_exam_hostel_parody"
+    "story3d_viva_exam_hostel_parody",
+    "zack3d_sneezing_with_eyes_open_science",
+    "zack3d_holding_sneeze_dangers"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1363,7 +1367,9 @@
     "KAI CENAT LOSES HIS MIND! 😱 [Cred] #Shorts",
     "TriggeredInsaan's UNBELIEVABLE Clutch! 😱 #Shorts",
     "बाबूराव का नया स्टार्टअप आईडिया! 🚀😂 #Shorts",
-    "जब वाईवा में प्रोफेसर ने औकात पूछ ली! 😂🎓 #Shorts"
+    "जब वाईवा में प्रोफेसर ने औकात पूछ ली! 😂🎓 #Shorts",
+    "क्या छींकते वक्त आँखें खुल सकती हैं? 🤧👁️ #Shorts",
+    "छींक रोकने पर शरीर का क्या हाल होता है? 🤧⚠️ #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1428,7 +1434,9 @@
     "gaming_CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
     "gaming_AggressiveSuaveAirGuitarAMPEnergyCherry",
     "hera_pheri_startup_pitch",
-    "viva_exam_hostel_parody"
+    "viva_exam_hostel_parody",
+    "sneezing_with_eyes_open_science",
+    "holding_sneeze_dangers"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1808,6 +1816,18 @@
       "channel_id": 3,
       "source_id": "story3d_viva_exam_hostel_parody",
       "timestamp": "2026-12-01T04:48:32.212870+00:00"
+    },
+    {
+      "dhash": "68ccf070e8a96969",
+      "channel_id": 1,
+      "source_id": "zack3d_sneezing_with_eyes_open_science",
+      "timestamp": "2026-12-01T23:55:02.687150+00:00"
+    },
+    {
+      "dhash": "ac2f51324d2b0ed9",
+      "channel_id": 1,
+      "source_id": "zack3d_holding_sneeze_dangers",
+      "timestamp": "2026-12-01T23:55:11.798704+00:00"
     }
   ],
   "upload_logs": [
@@ -6307,6 +6327,28 @@
       "channel_id": 3,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-01T23:55:02.675984+00:00",
+      "title": "क्या छींकते वक्त आँखें खुल सकती हैं? 🤧👁️ #Shorts",
+      "type": "Zack 3D Hindi Explainer (Dark Psychology & ) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "HRyT_tuPUZ8",
+      "source_id": "zack3d_sneezing_with_eyes_open_science",
+      "query": "Dark Psychology & Mind Tricks",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-01T23:55:11.787824+00:00",
+      "title": "छींक रोकने पर शरीर का क्या हाल होता है? 🤧⚠️ #Shorts",
+      "type": "Zack 3D Hindi Explainer (Human Body Science) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "Jxt5UXThx6U",
+      "source_id": "zack3d_holding_sneeze_dangers",
+      "query": "Human Body Science (What happens if...)",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8583,6 +8625,36 @@
       "owner_token": "tok_3823_1796100508441_ce69da65",
       "uploading_timestamp": "2026-12-01T04:48:28.452566+00:00",
       "completed_timestamp": "2026-12-01T04:48:32.201934+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_sneezing_with_eyes_open_science": {
+      "source_id": "zack3d_sneezing_with_eyes_open_science",
+      "channel_id": 1,
+      "title": "क्या छींकते वक्त आँखें खुल सकती हैं? 🤧👁️ #Shorts",
+      "attempt_timestamp": "2026-12-01T23:54:57.573078+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "HRyT_tuPUZ8",
+      "error_details": null,
+      "pid": 3658,
+      "owner_token": "tok_3658_1796169297573_0f328bbb",
+      "uploading_timestamp": "2026-12-01T23:54:57.583396+00:00",
+      "completed_timestamp": "2026-12-01T23:55:02.675984+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_holding_sneeze_dangers": {
+      "source_id": "zack3d_holding_sneeze_dangers",
+      "channel_id": 1,
+      "title": "छींक रोकने पर शरीर का क्या हाल होता है? 🤧⚠️ #Shorts",
+      "attempt_timestamp": "2026-12-01T23:55:06.708972+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "Jxt5UXThx6U",
+      "error_details": null,
+      "pid": 3658,
+      "owner_token": "tok_3658_1796169306708_b4b3e93a",
+      "uploading_timestamp": "2026-12-01T23:55:06.719281+00:00",
+      "completed_timestamp": "2026-12-01T23:55:11.787824+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
