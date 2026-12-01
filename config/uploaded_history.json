@@ -535,7 +535,9 @@
     "9wb8LisUEoU",
     "BcevzozRemM",
     "JgR3nb-NRrQ",
-    "O32D73JqUlU"
+    "O32D73JqUlU",
+    "oBpjbSc-zgw",
+    "Al3hg8e313M"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -798,7 +800,9 @@
     "story3d_mirzapur_throne_wi_fi_parody",
     "zack3d_staring_at_flashing_lights_seizure",
     "CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
-    "AggressiveSuaveAirGuitarAMPEnergyCherry"
+    "AggressiveSuaveAirGuitarAMPEnergyCherry",
+    "story3d_hera_pheri_startup_pitch",
+    "story3d_viva_exam_hostel_parody"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -939,7 +943,8 @@
     "Hera Pheri / Phir Hera Pheri (Baburao-Raju-Shyam scheme comedy)",
     "twitch:IShowSpeed",
     "twitch:carryminati",
-    "twitch:TriggeredInsaan"
+    "twitch:TriggeredInsaan",
+    "3 Idiots / Kota Factory (College hostel & viva parody)"
   ],
   "used_script_titles": [
     "3 साइकोलॉजिकल ट्रिक्स जो सबको आपका दीवाना बना देंगी! 😱 #Shorts #PsychologyFacts",
@@ -1356,7 +1361,9 @@
     "कालीन भैया का वाईफाई पासवर्ड! 😂👑 #Shorts",
     "अगर आप तेज लाइट को लगातार देखें तो क्या होगा? ⚡😱 #Shorts",
     "KAI CENAT LOSES HIS MIND! 😱 [Cred] #Shorts",
-    "TriggeredInsaan's UNBELIEVABLE Clutch! 😱 #Shorts"
+    "TriggeredInsaan's UNBELIEVABLE Clutch! 😱 #Shorts",
+    "बाबूराव का नया स्टार्टअप आईडिया! 🚀😂 #Shorts",
+    "जब वाईवा में प्रोफेसर ने औकात पूछ ली! 😂🎓 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1419,7 +1426,9 @@
     "mirzapur_throne_wi_fi_parody",
     "staring_at_flashing_lights_seizure",
     "gaming_CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
-    "gaming_AggressiveSuaveAirGuitarAMPEnergyCherry"
+    "gaming_AggressiveSuaveAirGuitarAMPEnergyCherry",
+    "hera_pheri_startup_pitch",
+    "viva_exam_hostel_parody"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1787,6 +1796,18 @@
       "channel_id": 2,
       "source_id": "AggressiveSuaveAirGuitarAMPEnergyCherry",
       "timestamp": "2026-11-30T22:44:02.026371+00:00"
+    },
+    {
+      "dhash": "ccf0b0f0e8e8e869",
+      "channel_id": 3,
+      "source_id": "story3d_hera_pheri_startup_pitch",
+      "timestamp": "2026-12-01T04:48:24.419840+00:00"
+    },
+    {
+      "dhash": "92b29cf0e9696969",
+      "channel_id": 3,
+      "source_id": "story3d_viva_exam_hostel_parody",
+      "timestamp": "2026-12-01T04:48:32.212870+00:00"
     }
   ],
   "upload_logs": [
@@ -6264,6 +6285,28 @@
       "channel_id": 2,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-01T04:48:24.408998+00:00",
+      "title": "बाबूराव का नया स्टार्टअप आईडिया! 🚀😂 #Shorts",
+      "type": "Animated Story (Hera Pheri / Phir Hera Pheri) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "oBpjbSc-zgw",
+      "source_id": "story3d_hera_pheri_startup_pitch",
+      "query": "Hera Pheri / Phir Hera Pheri (Baburao-Raju-Shyam scheme comedy)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-01T04:48:32.201934+00:00",
+      "title": "जब वाईवा में प्रोफेसर ने औकात पूछ ली! 😂🎓 #Shorts",
+      "type": "Animated Story (3 Idiots / Kota Factory) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "Al3hg8e313M",
+      "source_id": "story3d_viva_exam_hostel_parody",
+      "query": "3 Idiots / Kota Factory (College hostel & viva parody)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8510,6 +8553,36 @@
       "owner_token": "tok_3636_1796078635544_da1051b7",
       "uploading_timestamp": "2026-11-30T22:43:55.555122+00:00",
       "completed_timestamp": "2026-11-30T22:44:02.015539+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_hera_pheri_startup_pitch": {
+      "source_id": "story3d_hera_pheri_startup_pitch",
+      "channel_id": 3,
+      "title": "बाबूराव का नया स्टार्टअप आईडिया! 🚀😂 #Shorts",
+      "attempt_timestamp": "2026-12-01T04:48:19.270754+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "oBpjbSc-zgw",
+      "error_details": null,
+      "pid": 3823,
+      "owner_token": "tok_3823_1796100499270_e088ed3e",
+      "uploading_timestamp": "2026-12-01T04:48:19.281479+00:00",
+      "completed_timestamp": "2026-12-01T04:48:24.408998+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_viva_exam_hostel_parody": {
+      "source_id": "story3d_viva_exam_hostel_parody",
+      "channel_id": 3,
+      "title": "जब वाईवा में प्रोफेसर ने औकात पूछ ली! 😂🎓 #Shorts",
+      "attempt_timestamp": "2026-12-01T04:48:28.441736+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "Al3hg8e313M",
+      "error_details": null,
+      "pid": 3823,
+      "owner_token": "tok_3823_1796100508441_ce69da65",
+      "uploading_timestamp": "2026-12-01T04:48:28.452566+00:00",
+      "completed_timestamp": "2026-12-01T04:48:32.201934+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
