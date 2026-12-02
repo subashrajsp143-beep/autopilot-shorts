@@ -541,7 +541,9 @@
     "HRyT_tuPUZ8",
     "Jxt5UXThx6U",
     "Cxc3COsMEdI",
-    "05S4Fdo3m4E"
+    "05S4Fdo3m4E",
+    "QbfPfSXSszs",
+    "ai0qRHeamZc"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -810,7 +812,9 @@
     "zack3d_sneezing_with_eyes_open_science",
     "zack3d_holding_sneeze_dangers",
     "DepressedEvilPlumberPrimeMe",
-    "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6"
+    "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
+    "story3d_engineering_musical_proxy_hack",
+    "story3d_scam_1992_salary_delay_parody"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -953,7 +957,8 @@
     "twitch:carryminati",
     "twitch:TriggeredInsaan",
     "3 Idiots / Kota Factory (College hostel & viva parody)",
-    "twitch:technogamerz"
+    "twitch:technogamerz",
+    "Scam 1992 (Stock market hustle & office drama parody)"
   ],
   "used_script_titles": [
     "3 साइकोलॉजिकल ट्रिक्स जो सबको आपका दीवाना बना देंगी! 😱 #Shorts #PsychologyFacts",
@@ -1376,7 +1381,9 @@
     "क्या छींकते वक्त आँखें खुल सकती हैं? 🤧👁️ #Shorts",
     "छींक रोकने पर शरीर का क्या हाल होता है? 🤧⚠️ #Shorts",
     "I actually pulled this off in Fortnite! 🤯 #Shorts",
-    "xQc Reveals The Truth About GTA 6! 🤯 #Shorts"
+    "xQc Reveals The Truth About GTA 6! 🤯 #Shorts",
+    "इंजीनियरिंग में अटेंडेंस का नया तरीका! 😂🎓 #Shorts",
+    "जब बॉस ने बोनस देने से किया मना! 😂💼 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1445,7 +1452,9 @@
     "sneezing_with_eyes_open_science",
     "holding_sneeze_dangers",
     "gaming_DepressedEvilPlumberPrimeMe",
-    "gaming_AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6"
+    "gaming_AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
+    "engineering_musical_proxy_hack",
+    "scam_1992_salary_delay_parody"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1849,6 +1858,18 @@
       "channel_id": 2,
       "source_id": "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
       "timestamp": "2026-12-02T07:05:49.512759+00:00"
+    },
+    {
+      "dhash": "ecd4d0cc4c2ccccc",
+      "channel_id": 3,
+      "source_id": "story3d_engineering_musical_proxy_hack",
+      "timestamp": "2026-12-02T12:36:26.640331+00:00"
+    },
+    {
+      "dhash": "179a4c4e4b8b0794",
+      "channel_id": 3,
+      "source_id": "story3d_scam_1992_salary_delay_parody",
+      "timestamp": "2026-12-02T12:36:36.300556+00:00"
     }
   ],
   "upload_logs": [
@@ -6392,6 +6413,28 @@
       "channel_id": 2,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-02T12:36:26.634028+00:00",
+      "title": "इंजीनियरिंग में अटेंडेंस का नया तरीका! 😂🎓 #Shorts",
+      "type": "Animated Story (3 Idiots / Kota Factory) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "QbfPfSXSszs",
+      "source_id": "story3d_engineering_musical_proxy_hack",
+      "query": "3 Idiots / Kota Factory (College hostel & viva parody)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-02T12:36:36.293874+00:00",
+      "title": "जब बॉस ने बोनस देने से किया मना! 😂💼 #Shorts",
+      "type": "Animated Story (Scam 1992) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "ai0qRHeamZc",
+      "source_id": "story3d_scam_1992_salary_delay_parody",
+      "query": "Scam 1992 (Stock market hustle & office drama parody)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8728,6 +8771,36 @@
       "owner_token": "tok_3605_1796195143132_7fe06a0f",
       "uploading_timestamp": "2026-12-02T07:05:43.140266+00:00",
       "completed_timestamp": "2026-12-02T07:05:49.504349+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_engineering_musical_proxy_hack": {
+      "source_id": "story3d_engineering_musical_proxy_hack",
+      "channel_id": 3,
+      "title": "इंजीनियरिंग में अटेंडेंस का नया तरीका! 😂🎓 #Shorts",
+      "attempt_timestamp": "2026-12-02T12:36:21.053334+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "QbfPfSXSszs",
+      "error_details": null,
+      "pid": 3465,
+      "owner_token": "tok_3465_1796214981053_7c39eeb0",
+      "uploading_timestamp": "2026-12-02T12:36:21.059700+00:00",
+      "completed_timestamp": "2026-12-02T12:36:26.634028+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_scam_1992_salary_delay_parody": {
+      "source_id": "story3d_scam_1992_salary_delay_parody",
+      "channel_id": 3,
+      "title": "जब बॉस ने बोनस देने से किया मना! 😂💼 #Shorts",
+      "attempt_timestamp": "2026-12-02T12:36:30.653669+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "ai0qRHeamZc",
+      "error_details": null,
+      "pid": 3465,
+      "owner_token": "tok_3465_1796214990653_f571d882",
+      "uploading_timestamp": "2026-12-02T12:36:30.660311+00:00",
+      "completed_timestamp": "2026-12-02T12:36:36.293874+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
