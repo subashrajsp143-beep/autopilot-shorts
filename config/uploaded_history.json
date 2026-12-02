@@ -539,7 +539,9 @@
     "oBpjbSc-zgw",
     "Al3hg8e313M",
     "HRyT_tuPUZ8",
-    "Jxt5UXThx6U"
+    "Jxt5UXThx6U",
+    "Cxc3COsMEdI",
+    "05S4Fdo3m4E"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -806,7 +808,9 @@
     "story3d_hera_pheri_startup_pitch",
     "story3d_viva_exam_hostel_parody",
     "zack3d_sneezing_with_eyes_open_science",
-    "zack3d_holding_sneeze_dangers"
+    "zack3d_holding_sneeze_dangers",
+    "DepressedEvilPlumberPrimeMe",
+    "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -948,7 +952,8 @@
     "twitch:IShowSpeed",
     "twitch:carryminati",
     "twitch:TriggeredInsaan",
-    "3 Idiots / Kota Factory (College hostel & viva parody)"
+    "3 Idiots / Kota Factory (College hostel & viva parody)",
+    "twitch:technogamerz"
   ],
   "used_script_titles": [
     "3 साइकोलॉजिकल ट्रिक्स जो सबको आपका दीवाना बना देंगी! 😱 #Shorts #PsychologyFacts",
@@ -1369,7 +1374,9 @@
     "बाबूराव का नया स्टार्टअप आईडिया! 🚀😂 #Shorts",
     "जब वाईवा में प्रोफेसर ने औकात पूछ ली! 😂🎓 #Shorts",
     "क्या छींकते वक्त आँखें खुल सकती हैं? 🤧👁️ #Shorts",
-    "छींक रोकने पर शरीर का क्या हाल होता है? 🤧⚠️ #Shorts"
+    "छींक रोकने पर शरीर का क्या हाल होता है? 🤧⚠️ #Shorts",
+    "I actually pulled this off in Fortnite! 🤯 #Shorts",
+    "xQc Reveals The Truth About GTA 6! 🤯 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1436,7 +1443,9 @@
     "hera_pheri_startup_pitch",
     "viva_exam_hostel_parody",
     "sneezing_with_eyes_open_science",
-    "holding_sneeze_dangers"
+    "holding_sneeze_dangers",
+    "gaming_DepressedEvilPlumberPrimeMe",
+    "gaming_AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1828,6 +1837,18 @@
       "channel_id": 1,
       "source_id": "zack3d_holding_sneeze_dangers",
       "timestamp": "2026-12-01T23:55:11.798704+00:00"
+    },
+    {
+      "dhash": "c466442899d6cb1f",
+      "channel_id": 2,
+      "source_id": "DepressedEvilPlumberPrimeMe",
+      "timestamp": "2026-12-02T07:05:39.116417+00:00"
+    },
+    {
+      "dhash": "0f2fc40100080765",
+      "channel_id": 2,
+      "source_id": "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
+      "timestamp": "2026-12-02T07:05:49.512759+00:00"
     }
   ],
   "upload_logs": [
@@ -6349,6 +6370,28 @@
       "channel_id": 1,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-02T07:05:39.108405+00:00",
+      "title": "I actually pulled this off in Fortnite! 🤯 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "Cxc3COsMEdI",
+      "source_id": "DepressedEvilPlumberPrimeMe",
+      "query": "twitch:technogamerz",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-02T07:05:49.504349+00:00",
+      "title": "xQc Reveals The Truth About GTA 6! 🤯 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "05S4Fdo3m4E",
+      "source_id": "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
+      "query": "twitch:xQc",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8655,6 +8698,36 @@
       "owner_token": "tok_3658_1796169306708_b4b3e93a",
       "uploading_timestamp": "2026-12-01T23:55:06.719281+00:00",
       "completed_timestamp": "2026-12-01T23:55:11.787824+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:DepressedEvilPlumberPrimeMe": {
+      "source_id": "DepressedEvilPlumberPrimeMe",
+      "channel_id": 2,
+      "title": "I actually pulled this off in Fortnite! 🤯 #Shorts",
+      "attempt_timestamp": "2026-12-02T07:05:33.960396+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "Cxc3COsMEdI",
+      "error_details": null,
+      "pid": 3605,
+      "owner_token": "tok_3605_1796195133960_39d081b5",
+      "uploading_timestamp": "2026-12-02T07:05:33.968821+00:00",
+      "completed_timestamp": "2026-12-02T07:05:39.108405+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6": {
+      "source_id": "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
+      "channel_id": 2,
+      "title": "xQc Reveals The Truth About GTA 6! 🤯 #Shorts",
+      "attempt_timestamp": "2026-12-02T07:05:43.132550+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "05S4Fdo3m4E",
+      "error_details": null,
+      "pid": 3605,
+      "owner_token": "tok_3605_1796195143132_7fe06a0f",
+      "uploading_timestamp": "2026-12-02T07:05:43.140266+00:00",
+      "completed_timestamp": "2026-12-02T07:05:49.504349+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
