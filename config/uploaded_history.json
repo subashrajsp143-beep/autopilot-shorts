@@ -545,7 +545,9 @@
     "QbfPfSXSszs",
     "ai0qRHeamZc",
     "_AZ6OO5VaMs",
-    "d8oySXYm_Ik"
+    "d8oySXYm_Ik",
+    "LC7L9hD7Lmk",
+    "T783rI5Tjqk"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -818,7 +820,9 @@
     "story3d_engineering_musical_proxy_hack",
     "story3d_scam_1992_salary_delay_parody",
     "zack3d_no_sleep_seven_days",
-    "zack3d_brain_freeze_ice_cream_science"
+    "zack3d_brain_freeze_ice_cream_science",
+    "BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+    "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1389,7 +1393,9 @@
     "इंजीनियरिंग में अटेंडेंस का नया तरीका! 😂🎓 #Shorts",
     "जब बॉस ने बोनस देने से किया मना! 😂💼 #Shorts",
     "अगर आप 7 दिन तक न सोएं तो दिमाग के साथ क्या होगा? 🧠⚠️ #Shorts",
-    "आइसक्रीम खाने पर सिर में दर्द क्यों होता है? 🍦🧠 #Shorts"
+    "आइसक्रीम खाने पर सिर में दर्द क्यों होता है? 🍦🧠 #Shorts",
+    "CASEOH GETS TERRIFIED IN THE BATHROOM! 😱 #Shorts",
+    "Jynxzi Gets Caught Off Guard! 😱 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1462,7 +1468,9 @@
     "engineering_musical_proxy_hack",
     "scam_1992_salary_delay_parody",
     "no_sleep_seven_days",
-    "brain_freeze_ice_cream_science"
+    "brain_freeze_ice_cream_science",
+    "gaming_BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+    "gaming_DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1890,6 +1898,18 @@
       "channel_id": 1,
       "source_id": "zack3d_brain_freeze_ice_cream_science",
       "timestamp": "2026-12-03T05:04:40.979606+00:00"
+    },
+    {
+      "dhash": "8281808180841000",
+      "channel_id": 2,
+      "source_id": "BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+      "timestamp": "2026-12-03T11:45:41.434278+00:00"
+    },
+    {
+      "dhash": "a686e8f26c6d180b",
+      "channel_id": 2,
+      "source_id": "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
+      "timestamp": "2026-12-03T11:45:50.366958+00:00"
     }
   ],
   "upload_logs": [
@@ -6477,6 +6497,28 @@
       "channel_id": 1,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-03T11:45:41.425444+00:00",
+      "title": "CASEOH GETS TERRIFIED IN THE BATHROOM! 😱 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "LC7L9hD7Lmk",
+      "source_id": "BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+      "query": "twitch:caseoh_",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-03T11:45:50.358040+00:00",
+      "title": "Jynxzi Gets Caught Off Guard! 😱 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "T783rI5Tjqk",
+      "source_id": "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
+      "query": "twitch:Jynxzi",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8873,6 +8915,36 @@
       "owner_token": "tok_4173_1796274276104_41e4fd34",
       "uploading_timestamp": "2026-12-03T05:04:36.119010+00:00",
       "completed_timestamp": "2026-12-03T05:04:40.968803+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF": {
+      "source_id": "BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+      "channel_id": 2,
+      "title": "CASEOH GETS TERRIFIED IN THE BATHROOM! 😱 #Shorts",
+      "attempt_timestamp": "2026-12-03T11:45:37.572823+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "LC7L9hD7Lmk",
+      "error_details": null,
+      "pid": 3434,
+      "owner_token": "tok_3434_1796298337572_d243a22b",
+      "uploading_timestamp": "2026-12-03T11:45:37.582189+00:00",
+      "completed_timestamp": "2026-12-03T11:45:41.425444+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD": {
+      "source_id": "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
+      "channel_id": 2,
+      "title": "Jynxzi Gets Caught Off Guard! 😱 #Shorts",
+      "attempt_timestamp": "2026-12-03T11:45:45.452460+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "T783rI5Tjqk",
+      "error_details": null,
+      "pid": 3434,
+      "owner_token": "tok_3434_1796298345452_a912bfeb",
+      "uploading_timestamp": "2026-12-03T11:45:45.461460+00:00",
+      "completed_timestamp": "2026-12-03T11:45:50.358040+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
