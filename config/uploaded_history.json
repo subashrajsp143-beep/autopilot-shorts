@@ -543,7 +543,9 @@
     "Cxc3COsMEdI",
     "05S4Fdo3m4E",
     "QbfPfSXSszs",
-    "ai0qRHeamZc"
+    "ai0qRHeamZc",
+    "_AZ6OO5VaMs",
+    "d8oySXYm_Ik"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -814,7 +816,9 @@
     "DepressedEvilPlumberPrimeMe",
     "AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
     "story3d_engineering_musical_proxy_hack",
-    "story3d_scam_1992_salary_delay_parody"
+    "story3d_scam_1992_salary_delay_parody",
+    "zack3d_no_sleep_seven_days",
+    "zack3d_brain_freeze_ice_cream_science"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1383,7 +1387,9 @@
     "I actually pulled this off in Fortnite! 🤯 #Shorts",
     "xQc Reveals The Truth About GTA 6! 🤯 #Shorts",
     "इंजीनियरिंग में अटेंडेंस का नया तरीका! 😂🎓 #Shorts",
-    "जब बॉस ने बोनस देने से किया मना! 😂💼 #Shorts"
+    "जब बॉस ने बोनस देने से किया मना! 😂💼 #Shorts",
+    "अगर आप 7 दिन तक न सोएं तो दिमाग के साथ क्या होगा? 🧠⚠️ #Shorts",
+    "आइसक्रीम खाने पर सिर में दर्द क्यों होता है? 🍦🧠 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1454,7 +1460,9 @@
     "gaming_DepressedEvilPlumberPrimeMe",
     "gaming_AbstemiousInquisitiveEyeballKappaWealth-E1hUDyHaTU1NFsG6",
     "engineering_musical_proxy_hack",
-    "scam_1992_salary_delay_parody"
+    "scam_1992_salary_delay_parody",
+    "no_sleep_seven_days",
+    "brain_freeze_ice_cream_science"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1870,6 +1878,18 @@
       "channel_id": 3,
       "source_id": "story3d_scam_1992_salary_delay_parody",
       "timestamp": "2026-12-02T12:36:36.300556+00:00"
+    },
+    {
+      "dhash": "072b4c8e0e0f0f96",
+      "channel_id": 1,
+      "source_id": "zack3d_no_sleep_seven_days",
+      "timestamp": "2026-12-03T05:04:32.080613+00:00"
+    },
+    {
+      "dhash": "2b2b4c8e0e0f0f96",
+      "channel_id": 1,
+      "source_id": "zack3d_brain_freeze_ice_cream_science",
+      "timestamp": "2026-12-03T05:04:40.979606+00:00"
     }
   ],
   "upload_logs": [
@@ -6435,6 +6455,28 @@
       "channel_id": 3,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-03T05:04:32.069817+00:00",
+      "title": "अगर आप 7 दिन तक न सोएं तो दिमाग के साथ क्या होगा? 🧠⚠️ #Shorts",
+      "type": "Zack 3D Hindi Explainer (Brain & Sleep Myst) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "_AZ6OO5VaMs",
+      "source_id": "zack3d_no_sleep_seven_days",
+      "query": "Brain & Sleep Mysteries",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-03T05:04:40.968803+00:00",
+      "title": "आइसक्रीम खाने पर सिर में दर्द क्यों होता है? 🍦🧠 #Shorts",
+      "type": "Zack 3D Hindi Explainer (Weird Medical & Su) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "d8oySXYm_Ik",
+      "source_id": "zack3d_brain_freeze_ice_cream_science",
+      "query": "Weird Medical & Survival Facts",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8801,6 +8843,36 @@
       "owner_token": "tok_3465_1796214990653_f571d882",
       "uploading_timestamp": "2026-12-02T12:36:30.660311+00:00",
       "completed_timestamp": "2026-12-02T12:36:36.293874+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_no_sleep_seven_days": {
+      "source_id": "zack3d_no_sleep_seven_days",
+      "channel_id": 1,
+      "title": "अगर आप 7 दिन तक न सोएं तो दिमाग के साथ क्या होगा? 🧠⚠️ #Shorts",
+      "attempt_timestamp": "2026-12-03T05:04:26.145892+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "_AZ6OO5VaMs",
+      "error_details": null,
+      "pid": 4173,
+      "owner_token": "tok_4173_1796274266145_3d890809",
+      "uploading_timestamp": "2026-12-03T05:04:26.156792+00:00",
+      "completed_timestamp": "2026-12-03T05:04:32.069817+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_brain_freeze_ice_cream_science": {
+      "source_id": "zack3d_brain_freeze_ice_cream_science",
+      "channel_id": 1,
+      "title": "आइसक्रीम खाने पर सिर में दर्द क्यों होता है? 🍦🧠 #Shorts",
+      "attempt_timestamp": "2026-12-03T05:04:36.104762+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "d8oySXYm_Ik",
+      "error_details": null,
+      "pid": 4173,
+      "owner_token": "tok_4173_1796274276104_41e4fd34",
+      "uploading_timestamp": "2026-12-03T05:04:36.119010+00:00",
+      "completed_timestamp": "2026-12-03T05:04:40.968803+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
