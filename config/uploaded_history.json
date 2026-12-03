@@ -547,7 +547,9 @@
     "_AZ6OO5VaMs",
     "d8oySXYm_Ik",
     "LC7L9hD7Lmk",
-    "T783rI5Tjqk"
+    "T783rI5Tjqk",
+    "qzcfc1UNTMY",
+    "mn_-3xAkvAA"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -822,7 +824,9 @@
     "zack3d_no_sleep_seven_days",
     "zack3d_brain_freeze_ice_cream_science",
     "BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
-    "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD"
+    "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
+    "story3d_scam_canteen_tea_stock_parody",
+    "story3d_srikant_vegetable_price_recon"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1395,7 +1399,9 @@
     "अगर आप 7 दिन तक न सोएं तो दिमाग के साथ क्या होगा? 🧠⚠️ #Shorts",
     "आइसक्रीम खाने पर सिर में दर्द क्यों होता है? 🍦🧠 #Shorts",
     "CASEOH GETS TERRIFIED IN THE BATHROOM! 😱 #Shorts",
-    "Jynxzi Gets Caught Off Guard! 😱 #Shorts"
+    "Jynxzi Gets Caught Off Guard! 😱 #Shorts",
+    "जब ऑफिस कैंटीन बना दलाल स्ट्रीट! 😂📈 #Shorts",
+    "श्रीकांत तिवारी का खुफिया सब्जी मिशन! 😂🥕 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1470,7 +1476,9 @@
     "no_sleep_seven_days",
     "brain_freeze_ice_cream_science",
     "gaming_BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
-    "gaming_DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD"
+    "gaming_DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
+    "scam_canteen_tea_stock_parody",
+    "srikant_vegetable_price_recon"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1910,6 +1918,18 @@
       "channel_id": 2,
       "source_id": "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
       "timestamp": "2026-12-03T11:45:50.366958+00:00"
+    },
+    {
+      "dhash": "2323c43b23c33333",
+      "channel_id": 3,
+      "source_id": "story3d_scam_canteen_tea_stock_parody",
+      "timestamp": "2026-12-03T16:45:23.308732+00:00"
+    },
+    {
+      "dhash": "1b33cc3331343133",
+      "channel_id": 3,
+      "source_id": "story3d_srikant_vegetable_price_recon",
+      "timestamp": "2026-12-03T16:45:31.492002+00:00"
     }
   ],
   "upload_logs": [
@@ -6519,6 +6539,28 @@
       "channel_id": 2,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-03T16:45:23.299378+00:00",
+      "title": "जब ऑफिस कैंटीन बना दलाल स्ट्रीट! 😂📈 #Shorts",
+      "type": "Animated Story (Scam 1992) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "qzcfc1UNTMY",
+      "source_id": "story3d_scam_canteen_tea_stock_parody",
+      "query": "Scam 1992 (Stock market hustle & office drama parody)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-03T16:45:31.483020+00:00",
+      "title": "श्रीकांत तिवारी का खुफिया सब्जी मिशन! 😂🥕 #Shorts",
+      "type": "Animated Story (The Family Man) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "mn_-3xAkvAA",
+      "source_id": "story3d_srikant_vegetable_price_recon",
+      "query": "The Family Man (Secret agent balancing home & mission)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -8945,6 +8987,36 @@
       "owner_token": "tok_3434_1796298345452_a912bfeb",
       "uploading_timestamp": "2026-12-03T11:45:45.461460+00:00",
       "completed_timestamp": "2026-12-03T11:45:50.358040+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_scam_canteen_tea_stock_parody": {
+      "source_id": "story3d_scam_canteen_tea_stock_parody",
+      "channel_id": 3,
+      "title": "जब ऑफिस कैंटीन बना दलाल स्ट्रीट! 😂📈 #Shorts",
+      "attempt_timestamp": "2026-12-03T16:45:16.285178+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "qzcfc1UNTMY",
+      "error_details": null,
+      "pid": 3545,
+      "owner_token": "tok_3545_1796316316285_2528acd5",
+      "uploading_timestamp": "2026-12-03T16:45:16.294119+00:00",
+      "completed_timestamp": "2026-12-03T16:45:23.299378+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_srikant_vegetable_price_recon": {
+      "source_id": "story3d_srikant_vegetable_price_recon",
+      "channel_id": 3,
+      "title": "श्रीकांत तिवारी का खुफिया सब्जी मिशन! 😂🥕 #Shorts",
+      "attempt_timestamp": "2026-12-03T16:45:27.362922+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "mn_-3xAkvAA",
+      "error_details": null,
+      "pid": 3545,
+      "owner_token": "tok_3545_1796316327362_9fcc54e8",
+      "uploading_timestamp": "2026-12-03T16:45:27.372031+00:00",
+      "completed_timestamp": "2026-12-03T16:45:31.483020+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
