@@ -549,7 +549,9 @@
     "LC7L9hD7Lmk",
     "T783rI5Tjqk",
     "qzcfc1UNTMY",
-    "mn_-3xAkvAA"
+    "mn_-3xAkvAA",
+    "B2MmnQ2JbOs",
+    "Og2lG0OqovA"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -826,7 +828,9 @@
     "BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
     "DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
     "story3d_scam_canteen_tea_stock_parody",
-    "story3d_srikant_vegetable_price_recon"
+    "story3d_srikant_vegetable_price_recon",
+    "zack3d_pimple_danger_triangle_face",
+    "zack3d_space_exposure_vacuum_survival"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1401,7 +1405,9 @@
     "CASEOH GETS TERRIFIED IN THE BATHROOM! 😱 #Shorts",
     "Jynxzi Gets Caught Off Guard! 😱 #Shorts",
     "जब ऑफिस कैंटीन बना दलाल स्ट्रीट! 😂📈 #Shorts",
-    "श्रीकांत तिवारी का खुफिया सब्जी मिशन! 😂🥕 #Shorts"
+    "श्रीकांत तिवारी का खुफिया सब्जी मिशन! 😂🥕 #Shorts",
+    "चेहरे पर पिंपल फोड़ने से मौत? 😱⚠️ #Shorts",
+    "अंतरिक्ष में बिना स्पेससूट के क्या होगा? 🌌😱 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1478,7 +1484,9 @@
     "gaming_BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
     "gaming_DeadSpikyDonkeyRuleFive-e0GrGpXt9WjyBYQD",
     "scam_canteen_tea_stock_parody",
-    "srikant_vegetable_price_recon"
+    "srikant_vegetable_price_recon",
+    "pimple_danger_triangle_face",
+    "space_exposure_vacuum_survival"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1930,6 +1938,18 @@
       "channel_id": 3,
       "source_id": "story3d_srikant_vegetable_price_recon",
       "timestamp": "2026-12-03T16:45:31.492002+00:00"
+    },
+    {
+      "dhash": "170f2d34259657a8",
+      "channel_id": 1,
+      "source_id": "zack3d_pimple_danger_triangle_face",
+      "timestamp": "2026-12-04T05:59:57.420351+00:00"
+    },
+    {
+      "dhash": "2b334c8e8e8e4d0e",
+      "channel_id": 1,
+      "source_id": "zack3d_space_exposure_vacuum_survival",
+      "timestamp": "2026-12-04T06:00:04.946956+00:00"
     }
   ],
   "upload_logs": [
@@ -6561,6 +6581,28 @@
       "channel_id": 3,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-04T05:59:57.412414+00:00",
+      "title": "चेहरे पर पिंपल फोड़ने से मौत? 😱⚠️ #Shorts",
+      "type": "Zack 3D Hindi Explainer (Weird Medical & Su) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "B2MmnQ2JbOs",
+      "source_id": "zack3d_pimple_danger_triangle_face",
+      "query": "Weird Medical & Survival Facts",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-04T06:00:04.938947+00:00",
+      "title": "अंतरिक्ष में बिना स्पेससूट के क्या होगा? 🌌😱 #Shorts",
+      "type": "Zack 3D Hindi Explainer (Space & Cosmos Ext) [Channel 1 (MiniTalesWorld)]",
+      "youtube_id": "Og2lG0OqovA",
+      "source_id": "zack3d_space_exposure_vacuum_survival",
+      "query": "Space & Cosmos Extremes",
+      "channel_id": 1,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -9017,6 +9059,36 @@
       "owner_token": "tok_3545_1796316327362_9fcc54e8",
       "uploading_timestamp": "2026-12-03T16:45:27.372031+00:00",
       "completed_timestamp": "2026-12-03T16:45:31.483020+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_pimple_danger_triangle_face": {
+      "source_id": "zack3d_pimple_danger_triangle_face",
+      "channel_id": 1,
+      "title": "चेहरे पर पिंपल फोड़ने से मौत? 😱⚠️ #Shorts",
+      "attempt_timestamp": "2026-12-04T05:59:53.719307+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "B2MmnQ2JbOs",
+      "error_details": null,
+      "pid": 3586,
+      "owner_token": "tok_3586_1796363993719_c782edb3",
+      "uploading_timestamp": "2026-12-04T05:59:53.727597+00:00",
+      "completed_timestamp": "2026-12-04T05:59:57.412414+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_1:zack3d_space_exposure_vacuum_survival": {
+      "source_id": "zack3d_space_exposure_vacuum_survival",
+      "channel_id": 1,
+      "title": "अंतरिक्ष में बिना स्पेससूट के क्या होगा? 🌌😱 #Shorts",
+      "attempt_timestamp": "2026-12-04T06:00:01.436739+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "Og2lG0OqovA",
+      "error_details": null,
+      "pid": 3586,
+      "owner_token": "tok_3586_1796364001436_66868ef9",
+      "uploading_timestamp": "2026-12-04T06:00:01.444728+00:00",
+      "completed_timestamp": "2026-12-04T06:00:04.938947+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
