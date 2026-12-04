@@ -553,7 +553,9 @@
     "B2MmnQ2JbOs",
     "Og2lG0OqovA",
     "Slnh3-zNK7k",
-    "UOQYCKHvCSQ"
+    "UOQYCKHvCSQ",
+    "fFb-9R6-C7U",
+    "H8WVV76Wkjg"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -834,7 +836,9 @@
     "zack3d_pimple_danger_triangle_face",
     "zack3d_space_exposure_vacuum_survival",
     "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
-    "TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp"
+    "TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
+    "story3d_family_man_swiggy_tracking_parody",
+    "story3d_stree_aadhar_card_otp_parody"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1413,7 +1417,9 @@
     "चेहरे पर पिंपल फोड़ने से मौत? 😱⚠️ #Shorts",
     "अंतरिक्ष में बिना स्पेससूट के क्या होगा? 🌌😱 #Shorts",
     "GTA 6 PHYSICS ARE BROKEN 🍔 #Shorts",
-    "Speed’s NEW Sportswear Brand Is Crazy! 😱 #Shorts"
+    "Speed’s NEW Sportswear Brand Is Crazy! 😱 #Shorts",
+    "जब खुफिया एजेंट ने किया जोमैटो ट्रैक! 😂🛵 #Shorts",
+    "जब स्त्री रात को 3 बजे आधार OTP मांगने आई! 😱👻 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1494,7 +1500,9 @@
     "pimple_danger_triangle_face",
     "space_exposure_vacuum_survival",
     "gaming_CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
-    "gaming_TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp"
+    "gaming_TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
+    "family_man_swiggy_tracking_parody",
+    "stree_aadhar_card_otp_parody"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1970,6 +1978,18 @@
       "channel_id": 2,
       "source_id": "TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
       "timestamp": "2026-12-04T18:09:20.751100+00:00"
+    },
+    {
+      "dhash": "ccf0b2e0e8e8e869",
+      "channel_id": 3,
+      "source_id": "story3d_family_man_swiggy_tracking_parody",
+      "timestamp": "2026-12-04T22:05:40.296885+00:00"
+    },
+    {
+      "dhash": "64f18e160ccccc8e",
+      "channel_id": 3,
+      "source_id": "story3d_stree_aadhar_card_otp_parody",
+      "timestamp": "2026-12-04T22:05:47.896472+00:00"
     }
   ],
   "upload_logs": [
@@ -6645,6 +6665,28 @@
       "channel_id": 2,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-04T22:05:40.285936+00:00",
+      "title": "जब खुफिया एजेंट ने किया जोमैटो ट्रैक! 😂🛵 #Shorts",
+      "type": "Animated Story (The Family Man) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "fFb-9R6-C7U",
+      "source_id": "story3d_family_man_swiggy_tracking_parody",
+      "query": "The Family Man (Secret agent balancing home & mission)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-04T22:05:47.884868+00:00",
+      "title": "जब स्त्री रात को 3 बजे आधार OTP मांगने आई! 😱👻 #Shorts",
+      "type": "Animated Story (Stree / Bhool Bhulaiyaa) [Channel 3 (Next Level Facts)]",
+      "youtube_id": "H8WVV76Wkjg",
+      "source_id": "story3d_stree_aadhar_card_otp_parody",
+      "query": "Stree / Bhool Bhulaiyaa (Spooky comedy night mystery)",
+      "channel_id": 3,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -9161,6 +9203,36 @@
       "owner_token": "tok_3691_1796407756987_38fae7bc",
       "uploading_timestamp": "2026-12-04T18:09:16.998745+00:00",
       "completed_timestamp": "2026-12-04T18:09:20.739802+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_family_man_swiggy_tracking_parody": {
+      "source_id": "story3d_family_man_swiggy_tracking_parody",
+      "channel_id": 3,
+      "title": "जब खुफिया एजेंट ने किया जोमैटो ट्रैक! 😂🛵 #Shorts",
+      "attempt_timestamp": "2026-12-04T22:05:36.167291+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "fFb-9R6-C7U",
+      "error_details": null,
+      "pid": 3624,
+      "owner_token": "tok_3624_1796421936167_3bf0d693",
+      "uploading_timestamp": "2026-12-04T22:05:36.178154+00:00",
+      "completed_timestamp": "2026-12-04T22:05:40.285936+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_3:story3d_stree_aadhar_card_otp_parody": {
+      "source_id": "story3d_stree_aadhar_card_otp_parody",
+      "channel_id": 3,
+      "title": "जब स्त्री रात को 3 बजे आधार OTP मांगने आई! 😱👻 #Shorts",
+      "attempt_timestamp": "2026-12-04T22:05:44.318891+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "H8WVV76Wkjg",
+      "error_details": null,
+      "pid": 3624,
+      "owner_token": "tok_3624_1796421944318_cc73c7d0",
+      "uploading_timestamp": "2026-12-04T22:05:44.329889+00:00",
+      "completed_timestamp": "2026-12-04T22:05:47.884868+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
