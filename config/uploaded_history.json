@@ -551,7 +551,9 @@
     "qzcfc1UNTMY",
     "mn_-3xAkvAA",
     "B2MmnQ2JbOs",
-    "Og2lG0OqovA"
+    "Og2lG0OqovA",
+    "Slnh3-zNK7k",
+    "UOQYCKHvCSQ"
   ],
   "used_source_ids": [
     "clip_01_mrbeast_island.mp4",
@@ -830,7 +832,9 @@
     "story3d_scam_canteen_tea_stock_parody",
     "story3d_srikant_vegetable_price_recon",
     "zack3d_pimple_danger_triangle_face",
-    "zack3d_space_exposure_vacuum_survival"
+    "zack3d_space_exposure_vacuum_survival",
+    "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
+    "TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp"
   ],
   "used_queries": [
     "MrBeast Island",
@@ -1407,7 +1411,9 @@
     "जब ऑफिस कैंटीन बना दलाल स्ट्रीट! 😂📈 #Shorts",
     "श्रीकांत तिवारी का खुफिया सब्जी मिशन! 😂🥕 #Shorts",
     "चेहरे पर पिंपल फोड़ने से मौत? 😱⚠️ #Shorts",
-    "अंतरिक्ष में बिना स्पेससूट के क्या होगा? 🌌😱 #Shorts"
+    "अंतरिक्ष में बिना स्पेससूट के क्या होगा? 🌌😱 #Shorts",
+    "GTA 6 PHYSICS ARE BROKEN 🍔 #Shorts",
+    "Speed’s NEW Sportswear Brand Is Crazy! 😱 #Shorts"
   ],
   "used_subject_keys": [
     "dark_psychology_silence_trick",
@@ -1486,7 +1492,9 @@
     "scam_canteen_tea_stock_parody",
     "srikant_vegetable_price_recon",
     "pimple_danger_triangle_face",
-    "space_exposure_vacuum_survival"
+    "space_exposure_vacuum_survival",
+    "gaming_CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
+    "gaming_TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp"
   ],
   "uploaded_thumbnail_hashes": [
     {
@@ -1950,6 +1958,18 @@
       "channel_id": 1,
       "source_id": "zack3d_space_exposure_vacuum_survival",
       "timestamp": "2026-12-04T06:00:04.946956+00:00"
+    },
+    {
+      "dhash": "8694e0eaf8d8f32b",
+      "channel_id": 2,
+      "source_id": "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
+      "timestamp": "2026-12-04T18:09:12.965065+00:00"
+    },
+    {
+      "dhash": "4d0980a5a0240498",
+      "channel_id": 2,
+      "source_id": "TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
+      "timestamp": "2026-12-04T18:09:20.751100+00:00"
     }
   ],
   "upload_logs": [
@@ -6603,6 +6623,28 @@
       "channel_id": 1,
       "origin": "github_actions",
       "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-04T18:09:12.954138+00:00",
+      "title": "GTA 6 PHYSICS ARE BROKEN 🍔 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "Slnh3-zNK7k",
+      "source_id": "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
+      "query": "twitch:Tminnzy",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    {
+      "timestamp": "2026-12-04T18:09:20.739802+00:00",
+      "title": "Speed’s NEW Sportswear Brand Is Crazy! 😱 #Shorts",
+      "type": "Gaming Clip (Original Audio) [Channel 2 (Pawsome Productions)]",
+      "youtube_id": "UOQYCKHvCSQ",
+      "source_id": "TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
+      "query": "twitch:IShowSpeed",
+      "channel_id": 2,
+      "origin": "github_actions",
+      "timezone": "UTC"
     }
   ],
   "pending_uploads": {
@@ -9089,6 +9131,36 @@
       "owner_token": "tok_3586_1796364001436_66868ef9",
       "uploading_timestamp": "2026-12-04T06:00:01.444728+00:00",
       "completed_timestamp": "2026-12-04T06:00:04.938947+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa": {
+      "source_id": "CrazyAdventurousGrouseBibleThump-OozYPdgpqtNDGgsa",
+      "channel_id": 2,
+      "title": "GTA 6 PHYSICS ARE BROKEN 🍔 #Shorts",
+      "attempt_timestamp": "2026-12-04T18:09:09.274144+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "Slnh3-zNK7k",
+      "error_details": null,
+      "pid": 3691,
+      "owner_token": "tok_3691_1796407749274_36ed1e40",
+      "uploading_timestamp": "2026-12-04T18:09:09.285222+00:00",
+      "completed_timestamp": "2026-12-04T18:09:12.954138+00:00",
+      "origin": "github_actions",
+      "timezone": "UTC"
+    },
+    "channel_2:TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp": {
+      "source_id": "TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
+      "channel_id": 2,
+      "title": "Speed’s NEW Sportswear Brand Is Crazy! 😱 #Shorts",
+      "attempt_timestamp": "2026-12-04T18:09:16.987784+00:00",
+      "status": "confirmed",
+      "youtube_video_id": "UOQYCKHvCSQ",
+      "error_details": null,
+      "pid": 3691,
+      "owner_token": "tok_3691_1796407756987_38fae7bc",
+      "uploading_timestamp": "2026-12-04T18:09:16.998745+00:00",
+      "completed_timestamp": "2026-12-04T18:09:20.739802+00:00",
       "origin": "github_actions",
       "timezone": "UTC"
     }
