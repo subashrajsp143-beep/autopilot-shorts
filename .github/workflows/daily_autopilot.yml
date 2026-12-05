@@ -5,13 +5,14 @@ concurrency:
   cancel-in-progress: false
 
 on:
-  schedule:
-    # 05:17 UTC = 10:47 AM IST (Channel 1: MiniTalesWorld Zack 3D Hindi Explainers)
-    - cron: '17 5 * * *'
-    # 09:23 UTC = 02:53 PM IST (Channel 2: Pawsome Productions Viral Gaming Clips)
-    - cron: '23 9 * * *'
-    # 14:19 UTC = 07:49 PM IST (Channel 3: Next Level Facts Trending Viral Clips)
-    - cron: '19 14 * * *'
+  # Paused temporarily while testing manual uploads & channel warm-up
+  # schedule:
+  #   # 05:17 UTC = 10:47 AM IST (Channel 1: MiniTalesWorld Zack 3D Hindi Explainers)
+  #   - cron: '17 5 * * *'
+  #   # 09:23 UTC = 02:53 PM IST (Channel 2: Pawsome Productions Viral Gaming Clips)
+  #   - cron: '23 9 * * *'
+  #   # 14:19 UTC = 07:49 PM IST (Channel 3: Next Level Facts Trending Viral Clips)
+  #   - cron: '19 14 * * *'
   workflow_dispatch:
     inputs:
       channel:
