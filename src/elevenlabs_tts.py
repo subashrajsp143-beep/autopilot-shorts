@@ -396,35 +396,38 @@ async def synthesize_line_pcm_and_words(
     Returns: (pcm_48k_stereo_int16, word_timings, backend_used).
 
     Priority chain:
-      1. Kokoro TTS (free, local, unlimited) — PRIMARY
-      2. ElevenLabs v4 + character timestamps — PREMIUM FALLBACK
-      3. Edge-TTS → gTTS — EMERGENCY FALLBACK
+      1. Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`, natural human Hindi voices) — PRIMARY
+      2. ElevenLabs v4 + character timestamps — PREMIUM FALLBACK (when quota allows)
+      3. Edge-TTS (`hi-IN-MadhurNeural` / `hi-IN-SwaraNeural`) → gTTS — FREE NATIVE HINDI FALLBACK
     """
     clean_text = sanitize_hindi_tts_text(text, default_fallback=default_fallback_text)
 
-    # --- 1. PRIMARY: Kokoro TTS (free, local, unlimited) ---
+    # --- 1. PRIMARY: Gemini 3.8 Flash TTS (natural expressive Hindi storytelling) ---
     try:
-        from src.kokoro_tts import is_kokoro_available, kokoro_synthesize_pcm, kokoro_proportional_words, resolve_kokoro_voice
+        from src.gemini_tts import is_gemini_tts_available, gemini_synthesize_pcm
     except ImportError:
         try:
-            from kokoro_tts import is_kokoro_available, kokoro_synthesize_pcm, kokoro_proportional_words, resolve_kokoro_voice
+            from gemini_tts import is_gemini_tts_available, gemini_synthesize_pcm
         except ImportError:
-            is_kokoro_available = lambda: False
+            is_gemini_tts_available = lambda: False
 
-    if is_kokoro_available():
+    if is_gemini_tts_available():
         try:
-            kokoro_voice = resolve_kokoro_voice(role_or_voice, gender="female")
-            pcm, dur = await asyncio.to_thread(
-                kokoro_synthesize_pcm,
-                clean_text,
-                tmp_dir,
-                stem,
-                voice=kokoro_voice,
+            pcm, dur, g_voice = await asyncio.wait_for(
+                asyncio.to_thread(
+                    gemini_synthesize_pcm,
+                    clean_text,
+                    tmp_dir,
+                    stem,
+                    role_or_voice=role_or_voice,
+                    emotion=emotion,
+                ),
+                timeout=28.0,
             )
-            words = kokoro_proportional_words(clean_text, dur)
-            return pcm, words, f"kokoro:{kokoro_voice}"
-        except Exception as kokoro_err:
-            print(f"⚠️ Kokoro TTS fallback triggered for {stem} ({kokoro_err}); trying ElevenLabs...")
+            words = _proportional_word_fallback(clean_text, dur)
+            return pcm, words, f"gemini-3.8-tts:{g_voice}"
+        except Exception as gem_err:
+            print(f"⚠️ Gemini 3.8 TTS fallback triggered for {stem} ({gem_err}); trying next backend...")
 
     # --- 2. PREMIUM FALLBACK: ElevenLabs ---
     if is_elevenlabs_available():

@@ -114,7 +114,7 @@ class ElevenLabsIntegrationTests(unittest.TestCase):
             text = "दुनिया का सबसे रहस्यमयी सच क्या आप जानते हैं?"
             with patch.dict(os.environ, {"ELEVENLABS_API_KEY": "test_key_mock"}, clear=False):
                 with patch.object(elevenlabs_tts, "_get_client", return_value=fake_client):
-                    with patch("src.kokoro_tts.is_kokoro_available", return_value=False):
+                    with patch("src.gemini_tts.is_gemini_tts_available", return_value=False):
                         res = generate_audio(text, out_mp3, out_ass, voice="hi-IN-MadhurNeural")
 
             self.assertTrue(Path(out_mp3).exists())
@@ -162,7 +162,7 @@ class ElevenLabsIntegrationTests(unittest.TestCase):
 
             with patch.dict(os.environ, {"ELEVENLABS_API_KEY": "test_key_mock"}, clear=False):
                 with patch.object(elevenlabs_tts, "_get_client", return_value=fake_client):
-                    with patch("src.kokoro_tts.is_kokoro_available", return_value=False):
+                    with patch("src.gemini_tts.is_gemini_tts_available", return_value=False):
                         pcm1, lines_json1, words1 = asyncio.run(zack._build_narration_and_timing(zack_lines))
                         pcm3, lines_json3, words3 = asyncio.run(story._build_narration_and_timing(story_lines))
 
@@ -214,14 +214,15 @@ class ElevenLabsIntegrationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             with patch.dict(os.environ, {"ELEVENLABS_API_KEY": ""}, clear=False):
                 with patch("src.elevenlabs_tts.load_dotenv", return_value=False):
-                    with patch("edge_tts.Communicate", return_value=fake_comm):
-                        pcm, words, backend = asyncio.run(
-                            elevenlabs_tts.synthesize_line_pcm_and_words(
-                                "नमस्ते",
-                                Path(td),
-                                "fallback_test",
+                    with patch("src.gemini_tts.is_gemini_tts_available", return_value=False):
+                        with patch("edge_tts.Communicate", return_value=fake_comm):
+                            pcm, words, backend = asyncio.run(
+                                elevenlabs_tts.synthesize_line_pcm_and_words(
+                                    "नमस्ते",
+                                    Path(td),
+                                    "fallback_test",
+                                )
                             )
-                        )
             self.assertTrue(
             backend.startswith("edge-tts:") or backend.startswith("kokoro:")
         )

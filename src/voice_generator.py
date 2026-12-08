@@ -67,35 +67,35 @@ class VoiceGenerator:
         word_events: List[Dict[str, Any]] = []
         synthesized_ok = False
 
-        # --- 1. PRIMARY: Kokoro TTS (free, local, unlimited) ---
+        # --- 1. PRIMARY: Gemini 3.8 Flash TTS (natural expressive Hindi storytelling) ---
         try:
-            from src.kokoro_tts import is_kokoro_available as kokoro_ok, kokoro_synthesize, kokoro_proportional_words, resolve_kokoro_voice
+            from src.gemini_tts import is_gemini_tts_available as gemini_ok, gemini_synthesize_wav, resolve_gemini_voice
         except ImportError:
             try:
-                from kokoro_tts import is_kokoro_available as kokoro_ok, kokoro_synthesize, kokoro_proportional_words, resolve_kokoro_voice
+                from gemini_tts import is_gemini_tts_available as gemini_ok, gemini_synthesize_wav, resolve_gemini_voice
             except ImportError:
-                kokoro_ok = lambda: False
+                gemini_ok = lambda: False
 
-        if not synthesized_ok and kokoro_ok():
+        if not synthesized_ok and gemini_ok():
             try:
-                kokoro_voice = resolve_kokoro_voice(gender="female")
-                k_res = kokoro_synthesize(text, output_audio_path, voice=kokoro_voice)
-                dur = k_res.get("duration", 0)
-                word_events = kokoro_proportional_words(text, dur)
-                # Build sentence events from proportional words
-                raw_sents = [s.strip() for s in re.split(r'[।\.!\?]+', text) if s.strip()]
-                if not raw_sents:
-                    raw_sents = [text]
-                time_per_sent = dur / max(1, len(raw_sents))
-                cur = 0.0
-                for sent in raw_sents:
-                    s_end = min(dur, cur + time_per_sent)
-                    sentence_events.append({"start": cur, "end": s_end, "duration": s_end - cur, "text": sent})
-                    cur = s_end
-                synthesized_ok = True
-                print(f"🎙️ VoiceGenerator: Kokoro TTS ({kokoro_voice})")
-            except Exception as kokoro_err:
-                print(f"Notice: Kokoro TTS unavailable ({kokoro_err}). Trying ElevenLabs...")
+                g_voice, g_style = resolve_gemini_voice(self.voice)
+                g_res = await asyncio.wait_for(
+                    asyncio.to_thread(gemini_synthesize_wav, text, output_audio_path, voice=g_voice, style=g_style),
+                    timeout=30.0,
+                )
+                dur = g_res.get("duration", 0.0)
+                if dur > 0:
+                    raw_sents = [s.strip() for s in re.split(r'[।\.!\?]+', text) if s.strip()] or [text]
+                    time_per_sent = dur / max(1, len(raw_sents))
+                    cur = 0.0
+                    for sent in raw_sents:
+                        s_end = min(dur, cur + time_per_sent)
+                        sentence_events.append({"start": cur, "end": s_end, "duration": s_end - cur, "text": sent})
+                        cur = s_end
+                    synthesized_ok = True
+                    print(f"🎙️ VoiceGenerator: Gemini 3.8 TTS ({g_voice})")
+            except Exception as gem_err:
+                print(f"Notice: Gemini TTS unavailable ({gem_err}). Falling back...")
 
         # --- 2. PREMIUM FALLBACK: ElevenLabs ---
         if not synthesized_ok and is_elevenlabs_available():
